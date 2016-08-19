@@ -41,6 +41,8 @@ Return us json array of content object.
 ]
 ```
 
+Result [example](https://github.com/datanee/racontent/blob/master/contents.json)
+
 # Authentication
 
 ### Simple is better
