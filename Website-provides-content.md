@@ -42,7 +42,7 @@ x1y3z5t7
 
 #### 3. API's result (can be empty)
 
-Return us json array of content object.
+Return us json array of [content object](https://github.com/datanee/racontent/wiki/Content-json-object).
 ```
 [
 {content_object_1},
