@@ -50,5 +50,3 @@ We recommended you provide us API path and secret key as above to access content
 ### OAuth2
 
 If you really need a secured method to access the API, try OAuth2. In that case please notice us about the access method.
-
-Here is an instruction example for OAuth2.
