@@ -17,7 +17,9 @@
 
 There are 4 fields must not be null or empty. Other fields can be missed, null or empty.
 
-A note that **created_time** field must be presented in our date time format (ISO 8601)
+**created_time** field must be presented in [our date time format](https://github.com/datanee/racontent/wiki/Date-time-format) (ISO 8601)
+
+**Note**: you can add more fields that you think it's useful for recommendation. Please notice us in that case.
 
 # Json object
 
