@@ -4,7 +4,14 @@ First, please let us collect your website content to enable our recommendation e
 
 # Content API
 
-We need an API with secret key, so that we can send a POST request with specified time range params [from, to].
+We need an API with secret key, so that we can send a POST request with json body, example
+```
+{
+  "key": "x1y3z5t7",
+  "from": "2016-08-19T07:16:57Z",
+  "to": "2016-09-19T07:16:57Z"
+}
+```
 
 Your API returns an array of content objects, whose created dates are in the time range [from, to]
 
@@ -19,14 +26,18 @@ Path
 https://abc.com/content/provider
 ```
 
-Secret key
+Secret key (don't share to third-party)
 ```
 x1y3z5t7
 ```
 
 #### 2. Our POST request body
 ```
-key=x1y3z5t7&from=2016-08-19T07:16:57Z&to=2016-09-19T07:16:57Z
+{
+  "key": "x1y3z5t7",
+  "from": "2016-08-19T07:16:57Z",
+  "to": "2016-09-19T07:16:57Z"
+}
 ```
 
 #### 3. API's result (can be empty)
