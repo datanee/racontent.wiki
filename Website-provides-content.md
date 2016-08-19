@@ -21,12 +21,12 @@ Your API returns an array of content objects, whose created dates are in the tim
 
 #### 1. You provide us an API path target, and a secret key to access
 
-Path
+**Path**
 ```
 https://abc.com/content/provider
 ```
 
-Secret key (don't share to third-party)
+**Secret key** (don't share to third-party)
 ```
 x1y3z5t7
 ```
