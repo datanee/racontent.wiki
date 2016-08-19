@@ -15,7 +15,7 @@ We need an API with secret key, so that we can send a POST request with json bod
 
 Your API returns an array of content objects, whose created dates are in the time range [from, to]
 
-(We use date time format as ISO 8601)
+(We use [date time format](https://github.com/datanee/racontent/wiki/Date-time-format) as ISO 8601)
 
 ## Example:
 
