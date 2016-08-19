@@ -1,3 +1,5 @@
+Website wants a recommendation system, they need to provide us content via [API](https://github.com/datanee/racontent/wiki/Website-provides-content#content-api). This page describes the content object in [API result](https://github.com/datanee/racontent/wiki/Website-provides-content#3-apis-result-can-be-empty).
+
 # Object fields
 ```
 # Not null or empty fields
