@@ -28,7 +28,7 @@ At least 4 fields were required (see at minimum object example).
 
 But we highly recommend providing us more fields if you can, it performs better quality of recommendation (see full json object example)
 
-### Full json object example
+### Full json object example (recommended)
 
 **We recommend providing this for better quality of recommendation**
 ```
