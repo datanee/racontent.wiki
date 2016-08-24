@@ -24,7 +24,7 @@ There are 4 fields must not be null or empty. Other fields can be missed, null o
 
 # Json content object
 
-At least 4 fields were required: [url, title, content, create_time].
+Again, note that at least 4 fields were required: [**url**, **title**, **content**, **create_time**].
 
 But **we highly recommend providing us more fields if you can**, it performs better quality of recommendation.
 
