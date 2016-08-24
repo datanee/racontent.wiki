@@ -2,19 +2,18 @@ Website wants a recommendation system, they need to provide us content via [API]
 
 # Object fields
 ```
-# Not null or empty fields
-		String url;		// NOT NULL
-		String title;		// NOT NULL
-		String content;		// NOT NULL, it's ok if it contains html tags
-		String created_time;	// NOT NULL, must be ISO format yyyy-MM-ddTHH:mm:ssZ
+# REQUIRED FIELDS, MUST BE NOT NULL
+	String url;		// NOT NULL
+	String title;		// NOT NULL
+	String content;		// NOT NULL, it's ok if it contains html tags
+	String created_time;	// NOT NULL, must be ISO format yyyy-MM-ddTHH:mm:ssZ
 
-# Fields can be missed, null, or empty
-		String image;		// image of the content
-		String description;	// short description for the content
-		String[] keywords;	// list of content keywords
-		String[] categories;	// list of content categories
-		Integer popularity;	// an integer number present page views or visit count..
-	}
+# OPTIONAL FIELDS, MORE IS BETTER
+	String image;		// image of the content
+	String description;	// short description for the content
+	String[] keywords;	// list of content keywords
+	String[] categories;	// list of content categories
+	Integer popularity;	// an integer number present page views or visit count..
 ```
 
 There are 4 fields must not be null or empty. Other fields can be missed, null or empty.
