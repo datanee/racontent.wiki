@@ -23,9 +23,11 @@ There are 4 fields must not be null or empty. Other fields can be missed, null o
 
 **Note**: you can add more fields that you think it's useful for recommendation. Please notice us in that case.
 
-# Json object
+# Json content object
 
-### Full content json object example
+### Full json object example
+
+Full json object contains all fields described above. **We recommend providing this** for better quality of recommendation
 ```
 {
   "url": "http://songmoi.vn/doi-song-am-thuc/ca-phe-va-tinh",
@@ -49,7 +51,9 @@ There are 4 fields must not be null or empty. Other fields can be missed, null o
 }
 ```
 
-### Minimum json content object example
+### Minimum json object example
+
+Mininum json object contains at least [url, title, content, create_time] fields.
 ```
 {
   "url": "http://songmoi.vn/doi-song-am-thuc/ca-phe-va-tinh",
