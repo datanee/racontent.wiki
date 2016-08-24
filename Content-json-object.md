@@ -24,13 +24,12 @@ There are 4 fields must not be null or empty. Other fields can be missed, null o
 
 # Json content object
 
-At least 4 fields were required (see at minimum object example).
+At least 4 fields were required: [url, title, content, create_time].
 
-But we highly recommend providing us more fields if you can, it performs better quality of recommendation (see full json object example)
+But **we highly recommend providing us more fields if you can**, it performs better quality of recommendation.
 
-### Full json object example (recommended)
+### Json object example
 
-**We recommend providing this for better quality of recommendation**
 ```
 {
   "url": "http://songmoi.vn/doi-song-am-thuc/ca-phe-va-tinh",
@@ -51,17 +50,5 @@ But we highly recommend providing us more fields if you can, it performs better 
     "ĐỜI SỐNG - ẨM THỰC"
   ],
   "popularity": 100
-}
-```
-
-### Minimum json object example
-
-Mininum json object contains at least [url, title, content, create_time] fields.
-```
-{
-  "url": "http://songmoi.vn/doi-song-am-thuc/ca-phe-va-tinh",
-  "title": "Cà phê và tình",
-  "content": "Nhìn dòng người hối hả ngược xuôi, tự nhiên thấy cà phê sao giống với chuyện tình, chuyện đời quá đỗi…",
-  "created_time": "2016-08-19T16:50:34Z"
 }
 ```
