@@ -17,7 +17,7 @@ For example
 <html>
 	<head>
 		<title>Racontent.com</title>
-		<script src="js/datanee.js"></script>
+		<script src="http://cdn.racontent.com/js/racontent.log.js"></script>
 	</head>
 
 	<body>
