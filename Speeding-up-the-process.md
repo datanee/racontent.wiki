@@ -25,7 +25,7 @@ For example
 	</head>
 
 	<body>
-		<h1>Welcome to Racontent</h1>
+		<h1>Your website body content</h1>
 	</body>
 </html>
 ```
