@@ -16,8 +16,12 @@ For example
 <!DOCTYPE html>
 <html>
 	<head>
-		<title>Racontent.com</title>
+		<title>Your website title</title>
+		
+	<!-- begin insert our tracking script here -->
 		<script src="http://cdn.racontent.com/js/racontent.log.js"></script>
+	<!-- end insert tracking script -->
+
 	</head>
 
 	<body>
