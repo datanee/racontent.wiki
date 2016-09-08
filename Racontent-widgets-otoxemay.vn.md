@@ -2,7 +2,7 @@
 * [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-generic-widgets)
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-top-widget)
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-bottom-widget)
-* [Emdep.vn and Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-embedded-widgets-for-otoxemayvn)
+* [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-embedded-widgets-for-otoxemayvn)
 
 # The generic widgets
 
