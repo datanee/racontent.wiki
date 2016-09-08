@@ -1,12 +1,12 @@
 # Menu
-* The generic widgets
-   + The top widget
-   + The bottom widget
-* Emdep.vn and Otoxemay.vn
-   + Emdep.vn
-      - Embedded version
-      - The ribbon version
-   + Otoxemay.vn
+* [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-generic-widgets)
+   + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-top-widget)
+   + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-bottom-widget)
+* [Emdep.vn and Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-embedded-widgets-for-otoxemayvn-and-emdepvn)
+   + [Emdep.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#emdepvn)
+      - [Embedded version](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-embedded-version)
+      - [The ribbon version](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-ribbon-version)
+   + [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-ribbon-version)
 
 # The generic widgets
 
