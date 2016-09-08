@@ -46,7 +46,7 @@ The bottom widget will appear at the bottom of the browser window as can be seen
 
 ## Customize generic widget
 
-The generic widget will have the following format (int html code), one can always change the css to suite your need and the style of your website. 
+The generic widget will have the following format (in html code), one can always change the css to suite your need or the style of your website. 
 ```html
 <div id="datanee_recbox" style="visibility: visible;">
    <div id="datanee_header" style="text-align:right;">
