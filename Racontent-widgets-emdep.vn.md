@@ -5,7 +5,7 @@
 * [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-generic-widgets)
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-top-widget)
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-bottom-widget)
-   + [Customize your widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#customize your widget)
+   + [Customize your widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#customize-your-widget)
 
 
 # The embedded widgets for Emdep.vn
