@@ -1,6 +1,6 @@
 # Menu
 * [Emdep.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-embedded-widgets-for-emdepvn)
-   + [Embedded version](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-embedded-version)
+   + [Embedded version](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#widgets-for-emdepvn)
    + [The ribbon version](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-ribbon-version)
 * [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-generic-widgets)
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-top-widget)
