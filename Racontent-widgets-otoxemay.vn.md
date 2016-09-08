@@ -4,7 +4,7 @@
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-top-widget)
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-bottom-widget)
 
-# The embedded widgets for Otoxemay.vn
+# Widgets for Otoxemay.vn
 
 We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
 
