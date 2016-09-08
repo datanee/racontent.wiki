@@ -1,6 +1,6 @@
 # The generic widgets
 
-For our customers who are too lazy to design their own widget with our API, we provide two generic widgets: the top widget and the bottom widget. Note that, both of them will appear if you scroll down the page and stay on top of the window.
+For our customers who do not have enough time to design their own widget with our API, we provide two generic widgets: the top widget and the bottom widget. Note that, both of them will appear if you scroll down the page and stay on top of the window.
 
 In case your user does not want to see the widget, we also provide the hide and show button. When a user clicks on the button, the widget will be closed or opened automatically.
 
