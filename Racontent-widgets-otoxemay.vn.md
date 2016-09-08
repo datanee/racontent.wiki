@@ -1,10 +1,43 @@
 # Menu
+* [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-embedded-widgets-for-otoxemayvn)
 * [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-generic-widgets)
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-top-widget)
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-bottom-widget)
-* [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-embedded-widgets-for-otoxemayvn)
+
+# The embedded widgets for Otoxemay.vn
+
+We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
+
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.otoxemay.css">
+<script src="js/racontent.otoxemay.js"></script>
+```
+
+And the result will be
+
+![racontent_otoxemay](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_otoxemay.png)
 
 # The generic widgets
+
+## The top widget
+![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
+
+The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.top.css">
+<script src="js/racontent.top.js"></script>
+```
+
+## The bottom widget
+![racontent_bottom](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_bottom.png)
+
+The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.bottom.css">
+<script src="js/racontent.bottom.js"></script>
+```
+
+## Customize generic widget
 
 For our customers who do not have enough time to design their own widget with our API, we provide two generic widgets: the top widget and the bottom widget. Note that, both of them will appear if you scroll down the page and stay on top of the window.
 
@@ -57,34 +90,3 @@ The generic widget will have the following format (int html code), one can alway
    </div>
 </div>
 ```
-
-## The top widget
-![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
-
-The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.top.css">
-<script src="js/racontent.top.js"></script>
-```
-
-## The bottom widget
-![racontent_bottom](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_bottom.png)
-
-The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.bottom.css">
-<script src="js/racontent.bottom.js"></script>
-```
-
-# The embedded widgets for Otoxemay.vn
-
-We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
-
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.otoxemay.css">
-<script src="js/racontent.otoxemay.js"></script>
-```
-
-And the result will be
-
-![racontent_otoxemay](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_otoxemay.png)
