@@ -5,6 +5,10 @@
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-bottom-widget)
    + [Customize generic widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#customize-generic-widget) 
 
+# Note
+
+If we had asked you to add tracking script (for speeding up the process of recommendation engine). Please remove it after using these widgets
+
 # Widgets for Otoxemay.vn
 
 We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
