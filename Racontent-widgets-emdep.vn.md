@@ -2,11 +2,9 @@
 * [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-generic-widgets)
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-top-widget)
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-bottom-widget)
-* [Emdep.vn and Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-embedded-widgets-for-otoxemayvn-and-emdepvn)
-   + [Emdep.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#emdepvn)
-      - [Embedded version](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-embedded-version)
-      - [The ribbon version](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-ribbon-version)
-   + [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-ribbon-version)
+* [Emdep.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-embedded-widgets-for-otoxemayvn-and-emdepvn)
+   + [Embedded version](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-embedded-version)
+   + [The ribbon version](https://github.com/datanee/racontent/wiki/Racontent-widgets#the-ribbon-version)
 
 # The generic widgets
 
@@ -80,11 +78,9 @@ The bottom widget will appear at the bottom of the browser window as can be seen
 <script src="js/racontent.bottom.js"></script>
 ```
 
-# The embedded widgets for Otoxemay.vn and Emdep.vn
+# The embedded widgets for Emdep.vn
 
-We also provide two special embedded version for our first customers: Otoxemay.vn and Emdep.vn. To use this script just embed the given code into the header of your content pages
-
-## Emdep.vn
+We also provide two special embedded versions for our first customers: Emdep.vn. To use this script just embed the given code into the header of your content pages
 
 We have two different version for emdep.vn.
 ### The embedded version
@@ -106,14 +102,3 @@ And the result will be
 And the result will be
 
 ![racontent_emdep_2](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep_2.png)
-
-
-## Otoxemay.vn
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.otoxemay.css">
-<script src="js/racontent.otoxemay.js"></script>
-```
-
-And the result will be
-
-![racontent_otoxemay](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_otoxemay.png)
