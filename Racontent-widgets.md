@@ -1,3 +1,13 @@
+# Menu
+* The generic widgets
+   + The top widget
+   + The bottom widget
+* Emdep.vn and Otoxemay.vn
+   + Emdep.vn
+      - Embedded version
+      - The ribbon version
+   + Otoxemay.vn
+
 # The generic widgets
 
 For our customers who do not have enough time to design their own widget with our API, we provide two generic widgets: the top widget and the bottom widget. Note that, both of them will appear if you scroll down the page and stay on top of the window.
@@ -76,6 +86,18 @@ We also provide two special embedded version for our first customers: Otoxemay.v
 
 ## Emdep.vn
 
+We have two different version for emdep.vn.
+### The embedded version
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.emdep.embedded.css">
+<script src="js/racontent.emdep.embedded.js"></script>
+```
+
+And the result will be
+
+![racontent_emdep](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep.png)
+
+### The ribbon version
 ```javascript
 <link rel="stylesheet" type="text/css" href="css/racontent.emdep.css">
 <script src="js/racontent.emdep.js"></script>
@@ -83,7 +105,8 @@ We also provide two special embedded version for our first customers: Otoxemay.v
 
 And the result will be
 
-![racontent_emdep](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep.png)
+![racontent_emdep_2](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep_2.png)
+
 
 ## Otoxemay.vn
 ```javascript
