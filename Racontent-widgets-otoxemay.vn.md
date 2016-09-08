@@ -1,8 +1,9 @@
 # Menu
-* [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-embedded-widgets-for-otoxemayvn)
+* [Otoxemay.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#widgets-for-otoxemayvn)
 * [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-generic-widgets)
    + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-top-widget)
    + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#the-bottom-widget)
+   + [Customize generic widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-otoxemay.vn#customize-generic-widget) 
 
 # Widgets for Otoxemay.vn
 
@@ -18,6 +19,12 @@ And the result will be
 ![racontent_otoxemay](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_otoxemay.png)
 
 # The generic widgets
+
+For our customers who do not have enough time to design their own widget with our API, we provide two generic widgets, both of them will appear if you scroll down the page and stay on top of the window.
+
+In case your user does not want to see the widget, we also provide the hide and show button. When a user clicks on the button, the widget will be closed or opened automatically.
+
+Normally, our API returns more than 10 recommended items per request. To show all of the recommended items, we used jcarousel to move around them.
 
 ## The top widget
 ![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
@@ -38,12 +45,6 @@ The bottom widget will appear at the bottom of the browser window as can be seen
 ```
 
 ## Customize generic widget
-
-For our customers who do not have enough time to design their own widget with our API, we provide two generic widgets: the top widget and the bottom widget. Note that, both of them will appear if you scroll down the page and stay on top of the window.
-
-In case your user does not want to see the widget, we also provide the hide and show button. When a user clicks on the button, the widget will be closed or opened automatically.
-
-Normally, our API returns more than 10 recommended items per request. To show all of the recommended items, we used jcarousel to move around them.
 
 The generic widget will have the following format (int html code), one can always change the css to suite your need and the style of your website. 
 ```html
