@@ -7,7 +7,9 @@
 
 # Note
 
-If we had asked you to add tracking script (for speeding up the process of recommendation engine). Please remove it after using these widgets
+If we had asked you to add [tracking script](https://github.com/datanee/racontent/wiki/Speeding-up-the-process#tracking-scripts) (see [speeding up the process](https://github.com/datanee/racontent/wiki/Speeding-up-the-process) of recommendation engine). Please remove it after using these widgets.
+
+If we had not, ignore this note. ;)
 
 # Widgets for Otoxemay.vn
 
