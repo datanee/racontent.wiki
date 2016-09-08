@@ -1,10 +1,35 @@
 # Menu
-* [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-generic-widgets)
-   + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-top-widget)
-   + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-bottom-widget)
 * [Emdep.vn](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-embedded-widgets-for-emdepvn)
    + [Embedded version](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-embedded-version)
    + [The ribbon version](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-ribbon-version)
+* [The generic widgets](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-generic-widgets)
+   + [The top widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-top-widget)
+   + [The bottom widget](https://github.com/datanee/racontent/wiki/Racontent-widgets-emdep.vn#the-bottom-widget)
+
+# The embedded widgets for Emdep.vn
+
+We also provide two special embedded versions for our first customers: Emdep.vn. To use this script just embed the given code into the header of your content pages
+
+We have two different version for emdep.vn.
+### The embedded version
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.emdep.embedded.css">
+<script src="js/racontent.emdep.embedded.js"></script>
+```
+
+And the result will be
+
+![racontent_emdep](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep.png)
+
+### The ribbon version
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.emdep.css">
+<script src="js/racontent.emdep.js"></script>
+```
+
+And the result will be
+
+![racontent_emdep_2](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep_2.png)
 
 # The generic widgets
 
@@ -14,7 +39,27 @@ In case your user does not want to see the widget, we also provide the hide and 
 
 Normally, our API returns more than 10 recommended items per request. To show all of the recommended items, we used jcarousel to move around them.
 
-The generic widget will have the following format (int html code), one can always change the css to suite your need and the style of your website. 
+## The top widget
+![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
+
+The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.top.css">
+<script src="js/racontent.top.js"></script>
+```
+
+## The bottom widget
+![racontent_bottom](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_bottom.png)
+
+The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+```javascript
+<link rel="stylesheet" type="text/css" href="css/racontent.bottom.css">
+<script src="js/racontent.bottom.js"></script>
+```
+
+# Customize your widget
+
+The generic widget will have the following format (in html code), one can always change the css to suite your need or the style of your website. 
 ```html
 <div id="datanee_recbox" style="visibility: visible;">
    <div id="datanee_header" style="text-align:right;">
@@ -59,46 +104,3 @@ The generic widget will have the following format (int html code), one can alway
    </div>
 </div>
 ```
-
-## The top widget
-![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
-
-The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.top.css">
-<script src="js/racontent.top.js"></script>
-```
-
-## The bottom widget
-![racontent_bottom](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_bottom.png)
-
-The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.bottom.css">
-<script src="js/racontent.bottom.js"></script>
-```
-
-# The embedded widgets for Emdep.vn
-
-We also provide two special embedded versions for our first customers: Emdep.vn. To use this script just embed the given code into the header of your content pages
-
-We have two different version for emdep.vn.
-### The embedded version
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.emdep.embedded.css">
-<script src="js/racontent.emdep.embedded.js"></script>
-```
-
-And the result will be
-
-![racontent_emdep](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep.png)
-
-### The ribbon version
-```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.emdep.css">
-<script src="js/racontent.emdep.js"></script>
-```
-
-And the result will be
-
-![racontent_emdep_2](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep_2.png)
