@@ -9,10 +9,10 @@ The top widget will appear at the top of the browser window as can be seen from 
 ```
 <head>
 
-<-- our embeded script here >
+<-- begin embeded script here >
     <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.top.css">
     <script src="http://cdn.racontent.com/js/racontent.top.js"></script>
-<-- our embeded script here >
+<-- end embeded script here >
 
 </head>
 ```
