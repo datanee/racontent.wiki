@@ -6,6 +6,7 @@ Normally, our API returns more than 10 recommended items per request. To show al
 ![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
 
 The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+
 ```
 <head>
 
@@ -16,3 +17,6 @@ The top widget will appear at the top of the browser window as can be seen from 
 
 </head>
 ```
+
+
+If you want to customize the widget, check [here](https://github.com/datanee/racontent/wiki/Customize-generic-widget).
