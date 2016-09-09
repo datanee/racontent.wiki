@@ -16,8 +16,8 @@ If we had not, ignore this note. ;)
 We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
 
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.otoxemay.css">
-<script src="js/racontent.otoxemay.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.otoxemay.css">
+<script src="http://cdn.racontent.com/js/racontent.otoxemay.js"></script>
 ```
 
 And the result will be
@@ -37,8 +37,8 @@ Normally, our API returns more than 10 recommended items per request. To show al
 
 The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.top.css">
-<script src="js/racontent.top.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.top.css">
+<script src="http://cdn.racontent.com/js/racontent.top.js"></script>
 ```
 
 ## The bottom widget
@@ -46,8 +46,8 @@ The top widget will appear at the top of the browser window as can be seen from 
 
 The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.bottom.css">
-<script src="js/racontent.bottom.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.bottom.css">
+<script src="http://cdn.racontent.com/js/racontent.bottom.js"></script>
 ```
 
 ## Customize generic widget
