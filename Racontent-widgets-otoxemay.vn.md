@@ -15,9 +15,16 @@ If we had not, ignore this note. ;)
 
 We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
 
-```javascript
-<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.otoxemay.css">
-<script src="http://cdn.racontent.com/js/racontent.otoxemay.js"></script>
+
+```
+<head>
+
+<-- begin embeded script here >
+    <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.otoxemay.css">
+    <script src="http://cdn.racontent.com/js/racontent.otoxemay.js"></script>
+<-- end embeded script here >
+
+</head>
 ```
 
 And the result will be
