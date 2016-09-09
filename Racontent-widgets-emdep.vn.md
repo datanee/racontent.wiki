@@ -18,9 +18,17 @@ If we had not, ignore this note. ;)
 We provide 2 widgets, you can use **one**, or **both**.
 
 ### The embedded version
-```javascript
-<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
-<script src="http://cdn.racontent.com/js/racontent.emdep.embedded.js"></script>
+
+
+```
+<head>
+
+<-- begin embeded script here >
+    <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
+    <script src="http://cdn.racontent.com/js/racontent.emdep.embedded.js"></script>
+<-- end embeded script here >
+
+</head>
 ```
 
 And the result will be
@@ -28,9 +36,17 @@ And the result will be
 ![racontent_emdep](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_emdep.png)
 
 ### The ribbon version
-```javascript
-<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
-<script src="http://cdn.racontent.com/js/racontent.emdep.js"></script>
+
+
+```
+<head>
+
+<-- begin embeded script here >
+    <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
+    <script src="http://cdn.racontent.com/js/racontent.emdep.js"></script>
+<-- end embeded script here >
+
+</head>
 ```
 
 And the result will be
