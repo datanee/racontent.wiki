@@ -20,8 +20,8 @@ We also provide two special embedded versions for our first customers: Emdep.vn.
 We have two different version for emdep.vn.
 ### The embedded version
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.emdep.embedded.css">
-<script src="js/racontent.emdep.embedded.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
+<script src="http://cdn.racontent.com/js/racontent.emdep.embedded.js"></script>
 ```
 
 And the result will be
@@ -30,8 +30,8 @@ And the result will be
 
 ### The ribbon version
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.emdep.css">
-<script src="js/racontent.emdep.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
+<script src="http://cdn.racontent.com/js/racontent.emdep.js"></script>
 ```
 
 And the result will be
@@ -51,8 +51,8 @@ Normally, our API returns more than 10 recommended items per request. To show al
 
 The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.top.css">
-<script src="js/racontent.top.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.top.css">
+<script src="http://cdn.racontent.com/js/racontent.top.js"></script>
 ```
 
 ## The bottom widget
@@ -60,8 +60,8 @@ The top widget will appear at the top of the browser window as can be seen from 
 
 The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
 ```javascript
-<link rel="stylesheet" type="text/css" href="css/racontent.bottom.css">
-<script src="js/racontent.bottom.js"></script>
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.bottom.css">
+<script src="http://cdn.racontent.com/js/racontent.bottom.js"></script>
 ```
 
 # Customize your widget
