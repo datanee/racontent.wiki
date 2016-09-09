@@ -1,0 +1,18 @@
+For our customers who do not have enough time to design their own widget with our API, we provide a generic widgets, it will appear if you scroll down the page and stay on top of the window.
+
+In case your user does not want to see the widget, we also provide the hide and show button. When a user clicks on the button, the widget will be closed or opened automatically.
+
+Normally, our API returns more than 10 recommended items per request. To show all of the recommended items, we used jcarousel to move around them.
+![racontent_top](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_top.png)
+
+The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+```
+<head>
+
+<-- our embeded script here >
+    <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.top.css">
+    <script src="http://cdn.racontent.com/js/racontent.top.js"></script>
+<-- our embeded script here >
+
+</head>
+```
