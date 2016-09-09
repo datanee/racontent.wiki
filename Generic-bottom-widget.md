@@ -7,7 +7,11 @@ Normally, our API returns more than 10 recommended items per request. To show al
 ![racontent_bottom](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_bottom.png)
 
 The bottom widget will appear at the bottom of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
+
 ```
 <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.bottom.css">
 <script src="http://cdn.racontent.com/js/racontent.bottom.js"></script>
 ```
+
+
+If you want to customize the widget, check [here](https://github.com/datanee/racontent/wiki/Customize-generic-widget).
