@@ -66,6 +66,11 @@ The bottom widget will appear at the bottom of the browser window as can be seen
 
 # Customize your widget
 
+```javascript
+<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.generic.css">
+<script src="http://cdn.racontent.com/js/racontent.generic.js"></script>
+```
+
 The generic widget will have the following format (in html code), one can always change the css to suite your need or the style of your website. 
 ```html
 <div id="datanee_recbox" style="visibility: visible;">
