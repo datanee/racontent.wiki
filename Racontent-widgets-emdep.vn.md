@@ -15,9 +15,8 @@ If we had not, ignore this note. ;)
 
 # Widgets for Emdep.vn
 
-We also provide two special embedded versions for our first customers: Emdep.vn. To use this script just embed the given code into the header of your content pages
+We provide 2 widgets, you can use **one**, or **both**.
 
-We have two different version for emdep.vn.
 ### The embedded version
 ```javascript
 <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
