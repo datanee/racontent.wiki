@@ -7,15 +7,28 @@ Normally, our API returns more than 10 recommended items per request. To show al
 
 The top widget will appear at the top of the browser window as can be seen from the image above. To use this template, just embed the following lines into the header of your news content page.
 
-```
+This version will automatically embed the RaContent ribbon into our predefined position
+```html
 <head>
 
-<-- begin embeded script here >
+<!-- begin embeded script here -->
     <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.top.css">
     <script src="http://cdn.racontent.com/js/racontent.top.js"></script>
-<-- end embeded script here >
+<!-- end embeded script here -->
 
 </head>
+```
+
+This version will automatically embed the RaContent ribbon into your predefined position
+```html
+<body>
+   <!-- begin embedded script here -->
+   <div id="racontent_recs">
+                <script src="http://cdn.racontent.com/js/div/racontent.emdep.js"></script>
+                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
+   </div>
+   <!-- end embeded script here -->
+</body>
 ```
 
 
