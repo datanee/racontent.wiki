@@ -31,6 +31,8 @@ And the result will be
 
 ![racontent_otoxemay](https://raw.githubusercontent.com/datanee/racontent/master/imgs/racontent_otoxemay.png)
 
+Here's a demo: [http://cdn.racontent.com/demo/otoxemay/www.otoxemay.vn/cong-nghe/yamaha-su-dung-tri-tue-nhan-tao-de-cai-thien-an-toan-giao-thong.1.html](http://cdn.racontent.com/demo/otoxemay/www.otoxemay.vn/cong-nghe/yamaha-su-dung-tri-tue-nhan-tao-de-cai-thien-an-toan-giao-thong.1.html)
+
 # The generic widgets
 
 For our customers who do not have enough time to design their own widget with our API, we provide two generic widgets
