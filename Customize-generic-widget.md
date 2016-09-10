@@ -1,13 +1,32 @@
 # Customize your widget
 
+This version will automatically embed the RaContent ribbon into our predefined position
+```html
+<head>
+
+<!-- begin embeded script here -->
+    <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.generic.css">
+    <script src="http://cdn.racontent.com/js/racontent.generic.js"></script>
+<!-- end embeded script here -->
+
+</head>
+```
+
+This version will automatically embed the RaContent ribbon into your predefined position
+```html
+<body>
+   <!-- begin embedded script here -->
+   <div id="racontent_recs">
+                <script src="http://cdn.racontent.com/js/div/racontent.generic.js"></script>
+                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.generic.css">
+   </div>
+   <!-- end embeded script here -->
+</body>
+```
+
 For generic widgets (top, bottom). We support the same css for them.
 
 If you are using it, you can modify the css to show as you want.
-
-```
-<link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.generic.css">
-<script src="http://cdn.racontent.com/js/racontent.generic.js"></script>
-```
 
 The generic widget will have the following format (in html code), one can always change the css to suite your need or the style of your website. 
 ```
