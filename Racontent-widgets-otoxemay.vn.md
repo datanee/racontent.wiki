@@ -16,15 +16,28 @@ If we had not, ignore this note. ;)
 We also provide a special embedded version for our first customer: Otoxemay.vn. To use this script just embed the given code into the header of your content pages
 
 
-```
+This version will automatically embed the Racontent ribbon into our predefined position
+```html
 <head>
 
-<-- begin embeded script here >
+<!-- begin embedded script here -->
     <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.otoxemay.css">
     <script src="http://cdn.racontent.com/js/racontent.otoxemay.js"></script>
-<-- end embeded script here >
+<!-- end embeded script here -->
 
 </head>
+```
+
+This version will automatically embed the Racontent ribbon into your predefined position
+```html
+<body>
+   <!-- begin embedded script here -->
+   <div id="racontent_recs">
+                <script src="http://cdn.racontent.com/js/div/racontent.otoxemay.js"></script>
+                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.otoxemay.css">
+   </div>
+   <!-- end embeded script here -->
+</body>
 ```
 
 And the result will be
