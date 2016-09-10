@@ -24,8 +24,8 @@ This version will automatically embed the RaContent ribbon into your predefined 
 <body>
    <!-- begin embedded script here -->
    <div id="racontent_recs">
-                <script src="http://cdn.racontent.com/js/div/racontent.emdep.js"></script>
-                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
+                <script src="http://cdn.racontent.com/js/div/racontent.top.js"></script>
+                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.top.css">
    </div>
    <!-- end embeded script here -->
 </body>
