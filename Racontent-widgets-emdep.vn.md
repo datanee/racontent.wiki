@@ -20,15 +20,28 @@ We provide 2 widgets, you can use **one**, or **both**.
 ### The embedded version
 
 
-```
+This version will automatically embed the RaContent ribbon into our predefined position
+```html
 <head>
 
-<-- begin embeded script here >
+<!-- begin embedded script here -->
     <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
     <script src="http://cdn.racontent.com/js/racontent.emdep.embedded.js"></script>
-<-- end embeded script here >
+<!-- end embeded script here -->
 
 </head>
+```
+
+This version will automatically embed the RaContent ribbon into your predefined position
+```html
+<body>
+   <!-- begin embedded script here -->
+   <div id="racontent_recs">
+                <script src="http://cdn.racontent.com/js/div/racontent.emdep.embedded.js"></script>
+                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
+   </div>
+   <!-- end embeded script here -->
+</body>
 ```
 
 And the result will be
@@ -41,16 +54,30 @@ Demo is here: [http://cdn.racontent.com/demo/emdep/emdep.vn/lam-me/5-cau-noi-khi
 ### The ribbon version
 
 
-```
+This version will automatically embed the RaContent ribbon into our predefined position
+```html
 <head>
 
-<-- begin embeded script here >
+<!-- begin embeded script here -->
     <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
     <script src="http://cdn.racontent.com/js/racontent.emdep.js"></script>
-<-- end embeded script here >
+<!-- end embeded script here -->
 
 </head>
 ```
+
+This version will automatically embed the RaContent ribbon into your predefined position
+```html
+<body>
+   <!-- begin embedded script here -->
+   <div id="racontent_recs">
+                <script src="http://cdn.racontent.com/js/div/racontent.emdep.js"></script>
+                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
+   </div>
+   <!-- end embeded script here -->
+</body>
+```
+
 
 And the result will be
 
