@@ -20,7 +20,7 @@ We provide 2 widgets, you can use **one**, or **both**.
 ### The embedded version
 
 
-This version will automatically embed the RaContent ribbon into our predefined position
+This version will automatically embed the RaContent widget into your website.
 ```html
 <head>
 
@@ -32,7 +32,7 @@ This version will automatically embed the RaContent ribbon into our predefined p
 </head>
 ```
 
-This version will automatically embed the RaContent ribbon into your predefined position
+**OR**, use this if you want to add the widget to some specific version
 ```html
 <body>
    <!-- begin embedded script here -->
@@ -65,19 +65,6 @@ This version will automatically embed the RaContent ribbon into our predefined p
 
 </head>
 ```
-
-This version will automatically embed the RaContent ribbon into your predefined position
-```html
-<body>
-   <!-- begin embedded script here -->
-   <div id="racontent_recs">
-                <script src="http://cdn.racontent.com/js/div/racontent.emdep.js"></script>
-                <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
-   </div>
-   <!-- end embeded script here -->
-</body>
-```
-
 
 And the result will be
 
