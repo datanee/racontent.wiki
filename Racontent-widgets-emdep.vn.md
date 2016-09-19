@@ -19,20 +19,7 @@ We provide 2 widgets, you can use **one**, or **both**.
 
 ### The embedded version
 
-
-This version will automatically embed the RaContent widget into your website.
-```html
-<head>
-
-<!-- begin embedded script here -->
-    <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.embedded.css">
-    <script src="http://cdn.racontent.com/js/racontent.emdep.embedded.js"></script>
-<!-- end embeded script here -->
-
-</head>
-```
-
-**OR**, use this if you want to add the widget to some specific version
+Insert the widget to any position of your website:
 ```html
 <body>
    <!-- begin embedded script here -->
