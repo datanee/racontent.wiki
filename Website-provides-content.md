@@ -12,7 +12,7 @@ We need an API with secret key, so that we can send a POST request with json bod
   "to": "2016-09-19T07:16:57Z"
 }
 ```
-Your can also specific some post header suitable for your API (see more at example).
+Your can also specific some post header suitable for your API (see example bellow).
 
 Your API returns an array of content objects, whose created dates are in the time range [from, to]
 
@@ -30,7 +30,7 @@ https://abc.com/content/provider
 **Post request headers** (optional, you don't need to provide them)
 ```
 cache-control: no-cache
-postman-token: 69430bc5-56e4-47b4-ea29-3d9beedc8d43
+postman-token: 69430bc5-56e4-47b4-ea29-3d9boobc8d43
 ```
 
 **Secret key** (don't share to third-party)
