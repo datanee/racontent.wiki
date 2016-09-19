@@ -2,6 +2,8 @@ Want a recommendation system for your website? We are here to serve you **for fr
 
 First, please let us collect your website content to enable our recommendation engine.
 
+Note: consider to [speeding up the process](https://github.com/datanee/racontent/wiki/Speeding-up-the-process) by embedding tracking script, so we can start recommendation engine quicker.
+
 # Content API
 
 We need an API with secret key, so that we can send a POST request with json body, example
