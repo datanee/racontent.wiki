@@ -58,10 +58,10 @@ This version will automatically embed the RaContent ribbon into our predefined p
 ```html
 <head>
 
-<!-- begin embeded script here -->
+<!-- begin ribbon script here -->
     <link rel="stylesheet" type="text/css" href="http://cdn.racontent.com/css/racontent.emdep.css">
     <script src="http://cdn.racontent.com/js/racontent.emdep.js"></script>
-<!-- end embeded script here -->
+<!-- end ribbon script here -->
 
 </head>
 ```
